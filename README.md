@@ -16,8 +16,11 @@ This project predicts whether the Falcon 9 first stage will successfully land af
 │   └── 03_lab-jupyter-launch-site-location-v2.ipynb
 ├── Module 3/
 │   └── (Plotly Dash dashboard screenshots)
-└── Module 4/
-    └── SpaceX-Machine-Learning-Prediction-Part-5-v1.ipynb
+├── Module 4/
+│   └── SpaceX-Machine-Learning-Prediction-Part-5-v1.ipynb
+└── Module 5/
+    ├── ds-capstone-template-coursera.pptx
+    └── ds-capstone-template-coursera.pdf
 ````
 ## Methodology
 - **Data Collection** — SpaceX REST API v4 and Wikipedia web scraping
