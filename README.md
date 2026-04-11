@@ -5,6 +5,7 @@
 This project predicts whether the Falcon 9 first stage will successfully land after launch. SpaceX advertises Falcon 9 launches at $62M vs competitors at $165M+, with much of the savings coming from first stage reusability. Predicting landing success allows us to estimate launch costs and provides insight into SpaceX's competitive advantage.
 
 ## Project Structure
+````
 ├── Module 1/
 │   ├── 01_jupyter-labs-spacex-data-collection-api-v2.ipynb
 │   ├── 02_jupyter-labs-webscraping.ipynb
@@ -17,7 +18,7 @@ This project predicts whether the Falcon 9 first stage will successfully land af
 │   └── (Plotly Dash dashboard screenshots)
 └── Module 4/
     └── SpaceX-Machine-Learning-Prediction-Part-5-v1.ipynb
-
+````
 ## Methodology
 - **Data Collection** — SpaceX REST API v4 and Wikipedia web scraping
 - **Data Wrangling** — Missing value imputation, one-hot encoding, binary Class label creation
